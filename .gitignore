@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local environments and tools
+.venv/
+.tools/
+
+# Build outputs
+build/
+dist/
+
+# Editors
+.idea/
+.vscode/
+
+# Logs and temporary files
+*.log
+webbridge-req-*.json
